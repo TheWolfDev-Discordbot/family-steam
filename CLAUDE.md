@@ -66,7 +66,7 @@ Pruebas: no hay tests automatizados; se prueba en el navegador. La base de Fires
 Página única (`index.html`). Firebase se carga con los SDK "compat" desde gstatic; luego los scripts propios, en orden, cada uno cuelga su módulo del objeto global `window.FS`:
 
 - `js/firebase-config.js` → configuración pública del proyecto Firebase `family-steam`.
-- `js/config.js` → miembros (ids usados también en `firestore.rules`; avatar en `assets/avatars/<id>.png`, con iniciales si falta), cuota mínima anual (400 PEN), rango de años del selector (`yearRange`, 2026–2027; un año con compras fuera del rango también aparece) y URL del Worker.
+- `js/config.js` → miembros (ids usados también en `firestore.rules` y guardados en cada compra: al reemplazar a alguien se cambian nombre y avatar y se conserva el id, como Shadox con el id `phanlu`; avatar en `assets/avatars/` con el nombre en minúsculas, con iniciales si falta), cuota mínima anual (400 PEN), rango de años del selector (`yearRange`, 2026–2027; un año con compras fuera del rango también aparece) y URL del Worker.
 - `js/utils.js` → formato de moneda/fechas, ids, helpers de miembros.
 - `js/icons.js` → íconos pixel definidos como mapas de texto (`#` = pixel) que se convierten a SVG; `fillSlots()` reemplaza los `<span data-icon="...">` del HTML.
 - `js/theme.js` → selector de colores (botón "Colores" del encabezado). Las paletas se listan en `FS.config.themes` y sus colores están en `css/styles.css` (bloques `[data-theme="..."]`, todos con los mismos tokens). La elección se guarda en `localStorage` (`fs-theme`) solo en ese navegador; un `<script>` en el `<head>` la aplica antes de pintar.

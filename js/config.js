@@ -31,9 +31,12 @@ FS.config = {
 
   // Miembros del grupo familiar (nombres tal como aparecen en Steam).
   // "avatar" apunta a assets/avatars/; si no existe, se muestran iniciales.
+  // El "id" es la clave guardada en Firestore y validada en firestore.rules: no se cambia
+  // aunque cambie el miembro. Shadox reemplazó a Phan Lu en su lugar (id 'phanlu'),
+  // así que las compras que estaban a nombre de Phan Lu ahora cuentan para Shadox.
   members: [
     { id: 'thewolf', name: 'THE WOLF', avatar: 'assets/avatars/thewolf.png' },
-    { id: 'phanlu', name: 'Phan Lu', avatar: 'assets/avatars/phanlu.png' },
+    { id: 'phanlu', name: 'Shadox', avatar: 'assets/avatars/shadox.png' },
     { id: 'poetahalley', name: 'El poeta Halley', avatar: 'assets/avatars/poetahalley.png' },
     { id: 'zabatiel', name: 'Zabatiel', avatar: 'assets/avatars/zabatiel.png' },
     { id: 'yeonat', name: 'yeonat', avatar: 'assets/avatars/yeonat.png' },
